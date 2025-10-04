@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_IASG_P1P1</string>
+    <string name="p1t1">Saludo</string>
+    <string name="p1l1">Ingrese su nombre</string>
+    <string name="p1h1">Aqui su nombre</string>
+    <string name="btn1">Enviar</string>
+</resources>
